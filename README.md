@@ -9,7 +9,7 @@ Pantry Pal helps college students and roommates track the food in their fridge, 
 | Item | Link |
 |---|---|
 | Live app | https://pantry-freshness-tracker.lovable.app |
-| Presentation | [presentation folder](presentation) (PowerPoint with animated demo clips) |
+| Presentation | [Pantry_Pal_Dark_Final_animated.pptx](Pantry_Pal_Dark_Final_animated.pptx) (PowerPoint with animated demo clips) |
 
 ## Features
 
